@@ -79,3 +79,22 @@ a {
 .item-text {
     color: gray;
 }
+
+.quote {
+    background-color: #E5E7EB;
+    padding: 68px 0;
+}
+
+.quote-text {
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    padding: 0 58px;
+}
+
+.quote-author {
+    text-align: end;
+    font-weight: bold;
+    font-size: 20px;
+}
