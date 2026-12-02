@@ -98,3 +98,23 @@ a {
     font-weight: bold;
     font-size: 20px;
 }
+
+.action {
+    padding: 48px 0;
+}
+
+.action .container {
+    background-color: #3882F6;
+    border-radius: 8px;
+    width: 800px;
+    padding: 34px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.footer {
+    text-align: center;
+    background-color: #1F2937;
+    color: white;
+}
