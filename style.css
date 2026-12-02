@@ -1,6 +1,53 @@
 body {
+    font-family: "Roboto", Arial, sans-serif;
     padding: 0;
     margin: 0;
     display: flex;
     flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+    width: 900px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: darkslategrey;
+    color: white;
+    padding-bottom: 48px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+}
+
+.img-placeholder {
+    width: 500px;
+    height: 300px;
+    background-color: gray;
+}
+
+.navbar {
+    display: flex;
+    padding: 16px 0;
+    align-items: center;
+}
+
+.logo {
+    margin-right: auto;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 8px;
 }
